@@ -1,0 +1,9 @@
+python-dotenv
+openai
+fastapi
+uvicorn
+inngest
+llama-index-core
+llama-index-readers-file
+qdrant-client
+streamlit
